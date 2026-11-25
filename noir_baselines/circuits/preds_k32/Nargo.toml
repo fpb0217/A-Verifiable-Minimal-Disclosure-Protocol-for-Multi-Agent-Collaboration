@@ -1,0 +1,6 @@
+[package]
+name = "preds_k32"
+type = "bin"
+authors = [""]
+
+[dependencies]

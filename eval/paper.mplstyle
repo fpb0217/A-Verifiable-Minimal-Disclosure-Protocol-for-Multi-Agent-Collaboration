@@ -1,0 +1,40 @@
+# Shared paper style (IEEE two-column). Sizes set per figure: 3.5in single / 7.16in full width.
+font.family: serif
+font.serif: STIXGeneral, Times New Roman, Times
+mathtext.fontset: stix
+font.size: 7.5
+axes.titlesize: 7.5
+axes.labelsize: 7.5
+xtick.labelsize: 7
+ytick.labelsize: 7
+legend.fontsize: 6.5
+legend.frameon: False
+legend.handlelength: 1.6
+legend.borderaxespad: 0.3
+axes.linewidth: 0.6
+axes.edgecolor: 333333
+axes.labelcolor: 111111
+axes.spines.top: False
+axes.spines.right: False
+axes.grid: False
+axes.prop_cycle: cycler(color=["1a1a1a", "666666", "999999"])
+xtick.major.width: 0.6
+ytick.major.width: 0.6
+xtick.major.size: 2.5
+ytick.major.size: 2.5
+xtick.minor.size: 1.5
+ytick.minor.size: 1.5
+xtick.direction: out
+ytick.direction: out
+lines.linewidth: 1.0
+lines.markersize: 3.5
+hatch.linewidth: 0.5
+hatch.color: 333333
+patch.linewidth: 0.5
+patch.edgecolor: 333333
+savefig.dpi: 300
+savefig.bbox: tight
+savefig.pad_inches: 0.02
+pdf.fonttype: 42
+ps.fonttype: 42
+figure.dpi: 150

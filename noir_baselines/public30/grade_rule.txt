@@ -1,0 +1,3 @@
+Data spec (Chinese qualification grades -> qualification_level): 特级=5; 一级/壹级/甲级=4; 二级/贰级/乙级=3; 三级/叁级/丙级=2.
+"X级及以上 / X级或以上 / X级（含）以上" means qualification_level ge X. If several qualifications are required, use the first enterprise
+qualification's grade; if alternatives are joined by "或", use the lower grade. Qualification categories are not distinguished (one grade dimension).

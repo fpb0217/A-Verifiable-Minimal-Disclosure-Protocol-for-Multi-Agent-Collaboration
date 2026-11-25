@@ -1,0 +1,13 @@
+{
+  "name": "minreq-circom-groth16",
+  "version": "1.0.0",
+  "description": "Circom/Groth16 circuits and scripts for the MinReq experiments",
+  "private": true,
+  "type": "commonjs",
+  "dependencies": {
+    "circomlib": "^2.0.5",
+    "circomlibjs": "^0.1.7",
+    "snarkjs": "^0.7.5"
+  },
+  "license": "GPL-3.0"
+}

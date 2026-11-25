@@ -1,0 +1,6 @@
+[package]
+name = "preds_k8"
+type = "bin"
+authors = [""]
+
+[dependencies]
